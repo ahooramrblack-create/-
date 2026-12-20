@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mrblack_autocombo",
+  "version": "${version}",
+  "name": "MRBLACK AutoCombo",
+  "description": "Locks onto the player you manually target and repeats client-side attack attempts.",
+  "authors": ["MRBLACK"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.mrblack.autocombo.AutoComboAddon"]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "meteor-client": "*"
+  }
+}
